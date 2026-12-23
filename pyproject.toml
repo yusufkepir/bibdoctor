@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bibdoctor"
+version = "0.1.0"
+description = "Zero-dependency Python CLI to audit, deduplicate, normalize, and verify BibTeX (.bib) references against the CrossRef DOI API."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Yusuf Kepir", email = "yusufkepir@hotmail.com" }]
+requires-python = ">=3.10"
+dependencies = []
+keywords = [
+    "bibtex",
+    "doi",
+    "crossref",
+    "academic-writing",
+    "latex",
+    "citation-checker",
+    "bibliography",
+    "cli",
+]
+
+[project.scripts]
+bibdoctor = "bibdoctor.cli:main"

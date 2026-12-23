@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use bibdoctor in your academic workflow, please cite it as below."
+title: "bibdoctor: Zero-Dependency BibTeX & CrossRef DOI Verification CLI"
+version: "0.1.0"
+date-released: "2026-12-23"
+license: MIT
+authors:
+  - family-names: "Kepir"
+    given-names: "Yusuf"
+repository-code: "https://github.com/yusufkepir/bibdoctor"
+keywords:
+  - BibTeX
+  - DOI verification
+  - CrossRef
+  - LaTeX
+  - academic publishing
