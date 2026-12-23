@@ -7,7 +7,7 @@ name = "bibdoctor"
 version = "0.1.0"
 description = "Zero-dependency Python CLI to audit, deduplicate, normalize, and verify BibTeX (.bib) references against the CrossRef DOI API."
 readme = "README.md"
-license = { file = "LICENSE" }
+license = { text = "MIT" }
 authors = [{ name = "Yusuf Kepir", email = "yusufkepir@hotmail.com" }]
 requires-python = ">=3.10"
 dependencies = []
@@ -22,5 +22,13 @@ keywords = [
     "cli",
 ]
 
+[project.urls]
+Homepage = "https://github.com/yusufkepir/bibdoctor"
+Repository = "https://github.com/yusufkepir/bibdoctor"
+Issues = "https://github.com/yusufkepir/bibdoctor/issues"
+
 [project.scripts]
 bibdoctor = "bibdoctor.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["bibdoctor*"]

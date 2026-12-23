@@ -1,5 +1,6 @@
 # bibdoctor — Zero-Dependency BibTeX & DOI Verifier CLI
 
+[![PyPI](https://img.shields.io/pypi/v/bibdoctor.svg)](https://pypi.org/project/bibdoctor/)
 [![CI](https://github.com/yusufkepir/bibdoctor/actions/workflows/ci.yml/badge.svg)](https://github.com/yusufkepir/bibdoctor/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](https://www.python.org/)
@@ -20,7 +21,15 @@ When you write a thesis or research paper, `.bib` files easily get messy (duplic
 
 ## Easy Setup Guide (Step-by-Step)
 
-### Option A: Traditional Setup (2 Simple Commands — No `pip install` Needed!)
+### Option A: Traditional Setup (1 Command via PyPI, or Zero-Install Clone)
+
+**Fastest way (PyPI):**
+```bash
+pip install bibdoctor
+bibdoctor check references.bib --verify-doi
+```
+
+**Or run directly from source (zero `pip install` needed!):**
 
 1. **Install Python 3.10+** from [python.org](https://www.python.org/downloads/) *(on Windows, check **"Add Python to PATH"**)*.
 2. **Open your terminal** and clone the repo:
